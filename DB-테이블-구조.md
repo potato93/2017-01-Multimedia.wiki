@@ -1,0 +1,11 @@
+- telestration(데이터베이스명)
+    - user
+        - user_id, user_pw?
+    - gameRoom
+        - room_id(고유번호), room_order(순번 짝:단어, 홀:그림), room_word_id(정답 단어)
+    - gamePlay
+        - play_id(고유번호), play_room_id(게임 번호), play_room_order(순번 짝:단어, 홀:그림), play_data(단어,그림), play_user_id(작성자), play_date(작성일)
+    - word
+        - word_id(고유번호), word_data(단어), word_writer(출제자)
+    - imagetest
+        - id
