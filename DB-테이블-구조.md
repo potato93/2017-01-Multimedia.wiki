@@ -8,4 +8,4 @@
     - word
         - word_id(고유번호), word_data(단어), word_writer(출제자)
     - imagetest
-        - id
+        - image_id, image_data
