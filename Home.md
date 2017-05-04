@@ -1,1 +1,2 @@
 - [52.78.214.242](http://52.78.214.242)
+- mysql -u root -p telestration
