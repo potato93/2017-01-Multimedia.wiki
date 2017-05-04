@@ -1,2 +1,2 @@
 - [52.78.214.242](http://52.78.214.242)
-- mysql -u root -p telestration
+- [DB 접속(phpmyadmin)](http://52.78.214.242/phpmyadmin/db_structure.php?server=1&db=telestration)
