@@ -2,12 +2,19 @@
     - user
         - user_id, user_pw?
     - gameRoom
+
 +--------------+---------+------+-----+---------+----------------+
+
 | Field        | Type    | Null | Key | Default | Extra          |
+
 +--------------+---------+------+-----+---------+----------------+
+
 | room_id      | int(11) | NO   | PRI | NULL    | auto_increment |
+
 | room_order   | int(11) | YES  |     | NULL    |                |
+
 | room_word_id | int(11) | YES  |     | NULL    |                |
+
 +--------------+---------+------+-----+---------+----------------+
         - room_id(고유번호), room_order(순번 짝:단어, 홀:그림), room_word_id(정답 단어)
     - gamePlay
