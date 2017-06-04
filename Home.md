@@ -1,2 +1,2 @@
-- [52.78.214.242](http://52.78.214.242)
-- [DB 접속(phpmyadmin)](http://52.78.214.242/phpmyadmin/db_structure.php?server=1&db=telestration)
+- [multi.gamjabox.kr](http://multi.gamjabox.kr)
+- [DB 접속(phpmyadmin)](http://www.gamjabox.kr/phpmyadmin/db_structure.php?db=telestration)
