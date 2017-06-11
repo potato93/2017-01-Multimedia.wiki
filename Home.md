@@ -1,2 +1,3 @@
 - [multi.gamjabox.kr](http://multi.gamjabox.kr)
+- sftp 포트: 26548
 - [DB 접속(phpmyadmin)](http://www.gamjabox.kr/phpmyadmin/db_structure.php?db=telestration)
